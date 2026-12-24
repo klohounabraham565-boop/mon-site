@@ -433,3 +433,282 @@ footer {
         box-sizing: border-box;
     }
 }
+/*==== NOUVEL EN TÊTE PROFESSIONNEL ====*/
+
+head {
+    background: linear-gradient(
+        135deg,
+        #0f172a,
+        #1d4ed8
+    );
+
+    color: white;
+    text-align: center;
+    padding: 70px 20px 55px;
+}
+
+header h1 {
+    color: white;
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+header p {
+    color: #dbeafe;
+    font-size: 1.2rem;
+}
+
+/*==== NAVIGATION PROFESSIONNELLE ====*/
+
+nav {
+    background-color: #0f172a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 18px 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 10px 16px;
+    border-radius: 8px;
+    transition: 0.3s ease;
+}
+
+nav a:hover{
+    background-color: #2563eb;
+    color: white;
+    transform: translateY(-2px);
+}
+
+/*==== SECTION MODERNES ====*/
+
+section {
+    background-color: #ffffff;
+    max-width: 1000px;
+    margin: 35px auto;
+    padding: 35px;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(15, 23, 42, 0.07);
+    transition: transform 0.3s ease,box-shadow 0.3s ease;
+}
+
+section:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.12);
+}
+
+section h2 {
+     color: #1d4ed8;
+     font-size: 1.7rem;
+     margin
+}
+
+/*==== BOUTTON PROFESSIONNELS  ====*/
+
+button,
+.btn{
+    background:linear-gradient(135deg,#2563eb, #d4ed8d);
+    color:white;
+    border:none;
+    padding: 13px 24px;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow:0 4px 12px rgba(37,99,235,0.25);
+}
+
+button:hover,
+.btn:hover {
+    background: linear-gradient(135deg,#1d4ed,#1e40af);
+    transform: tanslateY(-3px);
+    box-shadow:0 7px 18px rgba(37,99,235,0.35);
+}
+
+button:active,
+.btn:active{
+    transform: translateY(0);
+}
+
+/*==== CARTE DE COMPETENCE ====*/
+
+.competences{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.competence {
+    background: #eff6ff;
+    color: #1e40af;
+    padding: 22px;
+    border: 1px solid #dbeafe
+    border-radius: 14px;
+    min-width: 150px;
+    text-aligne: center;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.competence:hover{
+    background: #dbeafe;
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(37, 99, 235, 0.12);
+}
+
+/*==== PHOTO DE PRESENTATION ====*/
+
+img[alt="Photo de présentation"]{
+    display: block;
+    width: 250px;
+    max-width: 100%;
+    height: auto;
+    margin: 25px auto;
+    border-radius: 18px;
+    border: 4px side white;
+    box-shadow: 0 8px 25px rgba(15, 23, 42, 0.18);
+    transition: transform 0.3s ease;
+}
+
+img[alt="Photo de présentation"]:hover{
+    transform: scale(1.04);
+}
+
+/*==== TYPOGRAPHYE PROFESSIONNELLE ====*/
+
+body{
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    color: #1f2937;
+}
+
+h1,h2,h3{
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+h2{
+    font-size: clamp(1.5rem, 3vw, 2rem);
+}
+p{
+    margin-bottom: 16px;
+    line-height: 1.8;
+}
+section h2{
+    border-bottom: 3px solid #dbeafe;
+    line-height: 12px;
+}
+
+
+* ===== PIED DE PAGE PROFESSIONNEL ===== */
+footer {
+    background: linear-gradient(
+    135deg,#0f172a,#1d4ed8);
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+    margin-top: 50px;
+}
+footer p {
+    color: #dbeafe;
+    margin-bottom: 8px;
+}
+footer a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+footer a:hover {
+    color: #93c5fd;
+    text-decoration: underline;
+}
+
+/* ===== FORMULAIRE PROFESSIONNEL ===== */
+#contactForm {
+    background-color: #ffffff;
+    max-width: 650px;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(15, 23, 42, 0.08);
+}
+.form-group {
+    margin-bottom: 22px;
+}
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #1f2937;
+}
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+#formMessage {
+    margin-top: 15px;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* ===== FINITION ET RESPONSIVE ===== */
+html {
+    scroll-behavior: smooth;
+}
+
+* {
+    box-sizing: border-box;
+}
+@media (max-width: 600px) {
+    header {
+        padding: 45px 15px;
+    }
+    nav {
+        gap: 8px;padding: 12px;
+    }
+    nav a {
+        font-size: 14px;
+        padding: 9px 12px;
+    }
+    section {
+        margin: 20px 12px;
+        padding: 22px 16px;
+    }
+    .competences {
+       gap: 12px;
+    }
+    .competence {
+        flex: 1 1 130px;
+        min-width: 0;
+    }
+    #contactForm {
+        margin: 20px 12px;
+        padding: 20px;
+    }
+    footer {
+       padding: 28px 15px;
+    }
+}
+
